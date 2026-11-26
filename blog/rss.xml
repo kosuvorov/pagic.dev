@@ -7,6 +7,13 @@
   <description>Guides to customizing websites in Chrome, from the maker of Pagic.</description>
   <language>en</language>
   <item>
+    <title>A Stylus Alternative for People Who Don't Write CSS</title>
+    <link>https://pagic.dev/blog/stylus-alternative-without-css/</link>
+    <guid>https://pagic.dev/blog/stylus-alternative-without-css/</guid>
+    <pubDate>Thu, 26 Nov 2026 09:00:00 GMT</pubDate>
+    <description>Stylus is great if you write CSS. If you'd rather click, here's how to restyle websites in Chrome without code, and when to keep Stylus around anyway.</description>
+  </item>
+  <item>
     <title>How to Permanently Hide Any Element on a Website</title>
     <link>https://pagic.dev/blog/hide-elements-on-any-website/</link>
     <guid>https://pagic.dev/blog/hide-elements-on-any-website/</guid>

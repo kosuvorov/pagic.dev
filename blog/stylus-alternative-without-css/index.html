@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Stylus Alternative for People Who Don't Write CSS | Pagic</title>
+  <meta name="description" content="Stylus is great if you write CSS. If you'd rather click, here's how to restyle websites in Chrome without code, and when to keep Stylus around anyway.">
+  <link rel="canonical" href="https://pagic.dev/blog/stylus-alternative-without-css/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Konstantin Suvorov">
+  <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16141b" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/favicon-128.png">
+  <link rel="alternate" type="application/rss+xml" title="The Pagic blog" href="/blog/rss.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Pagic">
+  <meta property="og:url" content="https://pagic.dev/blog/stylus-alternative-without-css/">
+  <meta property="og:title" content="A Stylus Alternative for People Who Don't Write CSS">
+  <meta property="og:description" content="Stylus is great if you write CSS. If you'd rather click, here's how to restyle websites in Chrome without code, and when to keep Stylus around anyway.">
+  <meta property="og:image" content="https://pagic.dev/assets/shots2/colors-light.webp">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta property="article:modified_time" content="2026-11-26">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="A Stylus Alternative for People Who Don't Write CSS">
+  <meta name="twitter:description" content="Stylus is great if you write CSS. If you'd rather click, here's how to restyle websites in Chrome without code, and when to keep Stylus around anyway.">
+  <meta name="twitter:image" content="https://pagic.dev/assets/shots2/colors-light.webp">
+  <script>try { const theme = localStorage.getItem("pagic-theme"); if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme; } catch {}</script>
+  <link rel="preload" href="/assets/fonts/dm-sans-regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "A Stylus Alternative for People Who Don't Write CSS",
+    "description": "Stylus is great if you write CSS. If you'd rather click, here's how to restyle websites in Chrome without code, and when to keep Stylus around anyway.",
+    "image": "https://pagic.dev/assets/shots2/colors-light.webp",
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-11-26",
+    "author": {
+      "@type": "Person",
+      "name": "Konstantin Suvorov",
+      "url": "https://pagic.dev/about/",
+      "sameAs": [
+        "https://konsu.dev/",
+        "https://github.com/kosuvorov",
+        "https://www.linkedin.com/in/kosuvorov",
+        "https://www.youtube.com/@kosuvorov"
+      ]
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Pagic",
+      "url": "https://pagic.dev/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://pagic.dev/assets/pagic.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://pagic.dev/blog/stylus-alternative-without-css/"
+    },
+    "keywords": [
+      "stylus alternative",
+      "stylish alternative",
+      "user styles without code",
+      "custom css chrome extension",
+      "restyle website chrome"
+    ],
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "Pagic",
+      "applicationCategory": "BrowserApplication",
+      "url": "https://pagic.dev/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Pagic",
+        "item": "https://pagic.dev/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://pagic.dev/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "A Stylus Alternative for People Who Don't Write CSS",
+        "item": "https://pagic.dev/blog/stylus-alternative-without-css/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the best alternative to Stylus?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If you don't want to write CSS, Pagic, which restyles sites by clicking. If you do, Stylus is still the standard."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Stylish the same as Stylus?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Stylus is a fork of Stylish. Stylish was pulled from the Chrome and Firefox stores in 2018 after it was found sending browsing history to its owner, and Stylus says it collects nothing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can Pagic use user styles from userstyles.org or similar sites?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can paste a style's CSS into Pagic's Code box for that site. Pagic doesn't browse or auto-update style libraries."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Pagic need access to every site like Stylus?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Pagic starts with access to no sites and asks for each site you customize."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Pagic free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It's free for one site at a time, with every tool including Code. Pro covers every site and adds presets."
+        }
+      }
+    ]
+  }
+]
+  </script>
+  <script src="/config.js" defer></script>
+  <script src="/theme.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Pagic home">
+      <img src="/assets/wordmark-p.webp" alt="" width="140" height="200">
+      <span>agic</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="/#how">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <button type="button" class="theme-toggle" aria-label="Switch to dark mode" title="Light or dark">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+      <a class="button button-small" href="/#get">Get Pagic</a>
+    </nav>
+  </header>
+  <main class="post" id="main">
+    <article>
+      <nav class="post-crumbs" aria-label="Breadcrumb"><a href="/">Pagic</a> <span aria-hidden="true">›</span> <a href="/blog/">Blog</a></nav>
+      <h1>A Stylus Alternative for People Who Don't Write CSS</h1>
+      <p class="post-meta">By <a href="/about/" rel="author">Konstantin Suvorov</a>, who makes Pagic · <time datetime="2026-11-26">26 November 2026</time> · 4 min read</p>
+      <nav class="post-toc" aria-label="In this article"><p>In this article</p><ol><li><a href="#what-stylus-does-well">What Stylus does well</a></li><li><a href="#where-stylus-gets-hard">Where Stylus gets hard</a></li><li><a href="#how-pagic-handles-the-same-jobs-without-code">How Pagic handles the same jobs without code</a></li><li><a href="#can-i-still-write-css-in-pagic">Can I still write CSS in Pagic?</a></li><li><a href="#can-i-import-my-stylus-styles-into-pagic">Can I import my Stylus styles into Pagic?</a></li><li><a href="#which-should-you-use">Which should you use?</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li></ol></nav>
+      <div class="post-body">
+<p>The best Stylus alternative if you don&#39;t write CSS is a point-and-click tool that makes the same kinds of changes, saved per site. Pagic does that: click to hide, drag to recolor, pick a font, move and resize things, and it writes the styles for you. It also has a Code box for your own CSS, so you can mix the two. If you write CSS every day and want styles other people published, Stylus is still the better tool.</p>
+<h2 id="what-stylus-does-well">What Stylus does well</h2>
+<p>Stylus is a free, open-source manager for user styles: CSS that your browser applies to the sites you choose. It&#39;s been around for years, has over a million users on the Chrome Web Store, and can install ready-made themes from style libraries. If a site has a popular community theme, Stylus is the easiest way to get it.</p>
+<h2 id="where-stylus-gets-hard">Where Stylus gets hard</h2>
+<p>Every change is CSS. To hide a sidebar, you need to find its selector. To recolor a site, you need to find every color it uses. And many modern sites generate class names like <code>css-1x2y3z</code> that change when the site updates, so a style you wrote last month quietly stops working.</p>
+<p>None of that is a flaw in Stylus. It&#39;s a code editor, and it&#39;s a good one. It&#39;s just not the tool for someone who wants the sidebar gone and doesn&#39;t care how.</p>
+<h2 id="how-pagic-handles-the-same-jobs-without-code">How Pagic handles the same jobs without code</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Job</th>
+<th>In Stylus</th>
+<th>In Pagic</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Hide a sidebar</td>
+<td>Find its selector, write <code>display: none</code></td>
+<td>Click it, choose Hide</td>
+</tr>
+<tr>
+<td>Hide every promoted post</td>
+<td>Find a selector that matches only those</td>
+<td>Hide all like this</td>
+</tr>
+<tr>
+<td>Dark mode</td>
+<td>Write or install a dark theme</td>
+<td>Click the moon</td>
+</tr>
+<tr>
+<td>Tint the whole site</td>
+<td>Rewrite each color</td>
+<td>Drag the big dot</td>
+</tr>
+<tr>
+<td>Change one color everywhere</td>
+<td>Find each place it&#39;s used</td>
+<td>Colors → click the color → pick a new one</td>
+</tr>
+<tr>
+<td>Change the font</td>
+<td>Write a <code>font-family</code> rule</td>
+<td>Aa → pick any installed font</td>
+</tr>
+<tr>
+<td>Wider or narrower text</td>
+<td>Write <code>max-width</code> rules</td>
+<td>Text width slider</td>
+</tr>
+<tr>
+<td>Move a widget up</td>
+<td>Usually not possible with CSS alone</td>
+<td>Drag it with Move</td>
+</tr>
+<tr>
+<td>Your own CSS</td>
+<td>Yes</td>
+<td>Yes, in Code</td>
+</tr>
+</tbody></table></div>
+<p>Pagic picks elements the way a person would: the post, the banner, the sidebar, not the invisible box around it. When it hides &quot;all like this&quot;, it matches by what the items have in common, and keeps up with ones the site adds later.</p>
+<figure class="post-shot"><img class="on-light" src="/assets/shots2/colors-light.webp" alt="Pagic's color pad and its buttons for hiding, dark mode, fonts and notes" loading="lazy" decoding="async"><img class="on-dark" src="/assets/shots2/colors-dark.webp" alt="Pagic's color pad and its buttons for hiding, dark mode, fonts and notes" loading="lazy" decoding="async"><figcaption>Recoloring a site with two dots instead of a stylesheet.</figcaption></figure>
+
+<h2 id="can-i-still-write-css-in-pagic">Can I still write CSS in Pagic?</h2>
+<p>Yes. Turn on <strong>Code</strong> in Pagic&#39;s settings and add your own CSS for the site. It&#39;s applied last, so it wins over everything else. It&#39;s handy for the one change a click can&#39;t express, alongside the clicks for everything else.</p>
+<h2 id="can-i-import-my-stylus-styles-into-pagic">Can I import my Stylus styles into Pagic?</h2>
+<p>Not as a file, but the CSS itself works: copy a style&#39;s code from Stylus and paste it into Pagic&#39;s Code box for that site. Styles written for Stylus&#39;s <code>@-moz-document</code> blocks need the wrapper removed, so you paste just the rules inside.</p>
+<h2 id="which-should-you-use">Which should you use?</h2>
+<ul>
+<li><strong>You write CSS and like it:</strong> Stylus.</li>
+<li><strong>You want community themes for popular sites:</strong> Stylus.</li>
+<li><strong>You want to click on things and have them change, and keep it:</strong> Pagic.</li>
+<li><strong>You&#39;re coming from Arc Boosts:</strong> Pagic is closer, since Boosts were point-and-click too. See the <a href="/blog/arc-boosts-alternative-for-chrome/">Arc Boosts alternative guide</a>.</li>
+</ul>
+<p>Using both is fine too, as long as they&#39;re not restyling the same site at the same time.</p>
+<aside class="post-cta">
+  <img src="/assets/pagic.png" alt="" width="72" height="72" loading="lazy">
+  <div>
+    <p class="post-cta-title">Restyle a site without a stylesheet</p>
+    <p>Pagic is free for one site, with every tool, Code included.</p>
+    <a class="button button-small" href="https://chromewebstore.google.com/detail/pagic/lmpmkmabloeammjcjelokphkmaelokdp?utm_source=pagic.dev&utm_medium=blog&utm_campaign=stylus-alternative-without-css" data-umami-event="Install" data-umami-event-post="stylus-alternative-without-css">Add Pagic to Chrome</a>
+  </div>
+</aside>
+
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<p><strong>What is the best alternative to Stylus?</strong> If you don&#39;t want to write CSS, Pagic, which restyles sites by clicking. If you do, Stylus is still the standard.
+<strong>Is Stylish the same as Stylus?</strong> No. Stylus is a fork of Stylish. Stylish was pulled from the Chrome and Firefox stores in 2018 after it was found sending browsing history to its owner, and Stylus says it collects nothing.
+<strong>Can Pagic use user styles from userstyles.org or similar sites?</strong> You can paste a style&#39;s CSS into Pagic&#39;s Code box for that site. Pagic doesn&#39;t browse or auto-update style libraries.
+<strong>Does Pagic need access to every site like Stylus?</strong> No. Pagic starts with access to no sites and asks for each site you customize.
+<strong>Is Pagic free?</strong> It&#39;s free for one site at a time, with every tool including Code. Pro covers every site and adds presets.</p>
+
+      </div>
+      <aside class="post-cta">
+  <img src="/assets/pagic.png" alt="" width="72" height="72" loading="lazy">
+  <div>
+    <p class="post-cta-title">Make the page yours</p>
+    <p>Pagic is a free Chrome extension: hide anything, pick your colors, leave notes, and it stays that way every visit.</p>
+    <a class="button button-small" href="https://chromewebstore.google.com/detail/pagic/lmpmkmabloeammjcjelokphkmaelokdp?utm_source=pagic.dev&utm_medium=blog&utm_campaign=stylus-alternative-without-css" data-umami-event="Install" data-umami-event-post="stylus-alternative-without-css">Add Pagic to Chrome</a>
+  </div>
+</aside>
+      <footer class="post-author">
+        <img src="/assets/pagic.png" alt="" width="56" height="56" loading="lazy">
+        <p>I'm Konstantin, and I make Pagic on my own: a Chrome extension for hiding, recoloring and marking up any website. I write these guides from the problems I ran into while building it. Questions or corrections: <a href="mailto:support@pagic.dev">support@pagic.dev</a>.</p>
+      </footer>
+      <nav class="post-related" aria-label="More from the blog"><p>Keep reading</p><ul><li><a href="/blog/best-chrome-extensions-to-customize-websites/">8 Best Chrome Extensions to Customize Websites (2026)</a></li><li><a href="/blog/arc-boosts-alternative-for-chrome/">Arc Boosts Alternative: Keep Your Boosts After Arc Shuts Down</a></li><li><a href="/blog/does-dia-have-boosts/">Does Dia Have Boosts? What Arc Users Should Know</a></li></ul></nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <span>© 2026 Pagic</span>
+    <a href="/">Home</a>
+    <a href="/blog/">Blog</a>
+    <a href="/about/">About</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="/terms/">Purchase terms</a>
+    <a href="/support/">Support</a>
+  </footer>
+</body>
+</html>
