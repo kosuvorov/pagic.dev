@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hide YouTube Recommendations, Comments and Home Feed</title>
+  <meta name="description" content="Turn YouTube into a search box: hide the home feed, the Up next sidebar, comments and end screens in Chrome, and keep them hidden on every visit.">
+  <link rel="canonical" href="https://pagic.dev/blog/hide-youtube-recommendations-and-comments/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Konstantin Suvorov">
+  <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16141b" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/favicon-128.png">
+  <link rel="alternate" type="application/rss+xml" title="The Pagic blog" href="/blog/rss.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Pagic">
+  <meta property="og:url" content="https://pagic.dev/blog/hide-youtube-recommendations-and-comments/">
+  <meta property="og:title" content="How to Hide YouTube Recommendations, Comments and the Home Feed">
+  <meta property="og:description" content="Turn YouTube into a search box: hide the home feed, the Up next sidebar, comments and end screens in Chrome, and keep them hidden on every visit.">
+  <meta property="og:image" content="https://pagic.dev/assets/shots2/clean.webp">
+  <meta property="article:published_time" content="2026-12-01">
+  <meta property="article:modified_time" content="2026-12-01">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Hide YouTube Recommendations, Comments and the Home Feed">
+  <meta name="twitter:description" content="Turn YouTube into a search box: hide the home feed, the Up next sidebar, comments and end screens in Chrome, and keep them hidden on every visit.">
+  <meta name="twitter:image" content="https://pagic.dev/assets/shots2/clean.webp">
+  <script>try { const theme = localStorage.getItem("pagic-theme"); if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme; } catch {}</script>
+  <link rel="preload" href="/assets/fonts/dm-sans-regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How to Hide YouTube Recommendations, Comments and the Home Feed",
+    "description": "Turn YouTube into a search box: hide the home feed, the Up next sidebar, comments and end screens in Chrome, and keep them hidden on every visit.",
+    "image": "https://pagic.dev/assets/shots2/clean.webp",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "author": {
+      "@type": "Person",
+      "name": "Konstantin Suvorov",
+      "url": "https://pagic.dev/about/",
+      "sameAs": [
+        "https://konsu.dev/",
+        "https://github.com/kosuvorov",
+        "https://www.linkedin.com/in/kosuvorov",
+        "https://www.youtube.com/@kosuvorov"
+      ]
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Pagic",
+      "url": "https://pagic.dev/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://pagic.dev/assets/pagic.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://pagic.dev/blog/hide-youtube-recommendations-and-comments/"
+    },
+    "keywords": [
+      "hide youtube recommendations",
+      "hide youtube comments",
+      "remove youtube home feed",
+      "hide youtube sidebar",
+      "distraction free youtube"
+    ],
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "Pagic",
+      "applicationCategory": "BrowserApplication",
+      "url": "https://pagic.dev/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Pagic",
+        "item": "https://pagic.dev/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://pagic.dev/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "How to Hide YouTube Recommendations, Comments and the Home Feed",
+        "item": "https://pagic.dev/blog/hide-youtube-recommendations-and-comments/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I turn off recommendations on YouTube?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On desktop, pausing and clearing watch history empties the home feed. To also hide the Up next sidebar, comments and Shorts, use an extension like Pagic or Unhook."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I hide YouTube comments?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. In Pagic, hide the comments section, or use Style → Blur until hover so comments stay blurred until you point at them."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I get rid of the YouTube home feed?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Hide the video grid on the home page with Pagic, or pause and clear your watch history in YouTube's settings."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does hiding recommendations affect what YouTube recommends?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Hiding happens in your browser only; YouTube still sees what you watch as usual."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I undo it?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every hidden part is listed in Pagic's Changes, where you can switch it off or undo it."
+        }
+      }
+    ]
+  }
+]
+  </script>
+  <script src="/config.js" defer></script>
+  <script src="/theme.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Pagic home">
+      <img src="/assets/wordmark-p.webp" alt="" width="140" height="200">
+      <span>agic</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="/#how">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <button type="button" class="theme-toggle" aria-label="Switch to dark mode" title="Light or dark">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+      <a class="button button-small" href="/#get">Get Pagic</a>
+    </nav>
+  </header>
+  <main class="post" id="main">
+    <article>
+      <nav class="post-crumbs" aria-label="Breadcrumb"><a href="/">Pagic</a> <span aria-hidden="true">›</span> <a href="/blog/">Blog</a></nav>
+      <h1>How to Hide YouTube Recommendations, Comments and the Home Feed</h1>
+      <p class="post-meta">By <a href="/about/" rel="author">Konstantin Suvorov</a>, who makes Pagic · <time datetime="2026-12-01">1 December 2026</time> · 3 min read</p>
+      <nav class="post-toc" aria-label="In this article"><p>In this article</p><ol><li><a href="#what-can-you-turn-off-in-youtube-39-s-own-settings">What can you turn off in YouTube&#39;s own settings?</a></li><li><a href="#the-calm-youtube-setup-step-by-step">The calm YouTube setup, step by step</a></li><li><a href="#can-i-hide-recommendations-only-on-video-pages">Can I hide recommendations only on video pages?</a></li><li><a href="#what-about-a-dedicated-youtube-extension">What about a dedicated YouTube extension?</a></li><li><a href="#will-youtube-know-i-hid-things">Will YouTube know I hid things?</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li></ol></nav>
+      <div class="post-body">
+<p>To hide YouTube recommendations and comments on desktop, use an extension that hides parts of the page and remembers it. YouTube only lets you pause watch history, which empties the home feed but not the sidebar, comments or Shorts. With Pagic you click each part (the home feed, the Up next sidebar, the comments, the end screens) and choose <strong>Hide</strong>, once. Here&#39;s the setup that turns YouTube into a search box with videos.</p>
+<h2 id="what-can-you-turn-off-in-youtube-39-s-own-settings">What can you turn off in YouTube&#39;s own settings?</h2>
+<p>Not much on desktop:</p>
+<ul>
+<li><strong>Pause watch history</strong> (YouTube → Settings → Manage all history). With history off and empty, YouTube stops filling the home page with recommendations. But the Up next sidebar, comments, Shorts and end screens stay.</li>
+<li><strong>Autoplay</strong> has its own switch on the video player.</li>
+<li><strong>&quot;Not interested&quot; and &quot;Don&#39;t recommend channel&quot;</strong> tune recommendations one video at a time.</li>
+</ul>
+<p>Everything else needs to be hidden in the browser.</p>
+<h2 id="the-calm-youtube-setup-step-by-step">The calm YouTube setup, step by step</h2>
+<p>Open YouTube, click Pagic&#39;s icon and <strong>Customize this site</strong>. Then click the eraser to open <strong>Edit page</strong> with Hide picked, and work through these:</p>
+<ol>
+<li><strong>The home feed.</strong> Point at the grid of videos on the home page. Press <kbd>↑</kbd> until the whole grid is outlined, not one video, and click. Home is now just the search box and the sidebar.</li>
+<li><strong>Shorts.</strong> <kbd>Alt</kbd>-click a Shorts shelf to hide every Shorts shelf, and hide the Shorts link in the left sidebar. More detail in <a href="/blog/how-to-hide-youtube-shorts/">how to hide YouTube Shorts</a>.</li>
+<li><strong>Up next.</strong> Open any video. Point at the list of recommendations on the right and hide the whole column. The video stays where it is.</li>
+<li><strong>Comments.</strong> Scroll down and hide the comments section. Or, if you like reading comments sometimes, use <strong>Style → Blur until hover</strong> instead: they stay blurred until you point at them.</li>
+<li><strong>End screens.</strong> The cards and video tiles that cover the last seconds of a video can be hidden the same way when they appear. Pause near the end, then click one.</li>
+<li><strong>Explore, Trending, and the rest of the sidebar.</strong> Hide whichever sections you never use.</li>
+</ol>
+<p>Press <kbd>Esc</kbd> when you&#39;re done. All of it comes back hidden on your next visit.</p>
+<figure class="post-shot"><img src="/assets/shots2/clean.webp" alt="A page with its ads and pop-ups hidden" loading="lazy" decoding="async"><figcaption>Same idea as on YouTube: what you hide stays hidden.</figcaption></figure>
+
+<h2 id="can-i-hide-recommendations-only-on-video-pages">Can I hide recommendations only on video pages?</h2>
+<p>Yes, with Pagic Pro. A preset can apply only to pages whose address starts with something, like <code>/watch</code>. So you could keep recommendations on the home page and hide them while you watch, or the other way around. On Free, your changes apply to the whole site.</p>
+<h2 id="what-about-a-dedicated-youtube-extension">What about a dedicated YouTube extension?</h2>
+<p>Unhook is the popular one: it has switches for the home feed, related videos, comments, Shorts, end screens and more. If YouTube is the only site you want calmer, it&#39;s quick to set up.</p>
+<p>The reason to use Pagic instead is when YouTube isn&#39;t the only site. The same click-and-hide works on LinkedIn, X, Reddit and news sites, and it also does dark mode, fonts and notes. On Pagic&#39;s free plan, YouTube can be your one site.</p>
+<h2 id="will-youtube-know-i-hid-things">Will YouTube know I hid things?</h2>
+<p>No. Pagic only changes how the page looks in your browser. Nothing is sent to YouTube, and your account, history and recommendations elsewhere (on your phone or TV) are unaffected.</p>
+<aside class="post-cta">
+  <img src="/assets/pagic.png" alt="" width="72" height="72" loading="lazy">
+  <div>
+    <p class="post-cta-title">Turn YouTube into a search box</p>
+    <p>Pagic is free for one site, with every tool. Setup takes about two minutes.</p>
+    <a class="button button-small" href="https://chromewebstore.google.com/detail/pagic/lmpmkmabloeammjcjelokphkmaelokdp?utm_source=pagic.dev&utm_medium=blog&utm_campaign=hide-youtube-recommendations-and-comments" data-umami-event="Install" data-umami-event-post="hide-youtube-recommendations-and-comments">Add Pagic to Chrome</a>
+  </div>
+</aside>
+
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<p><strong>How do I turn off recommendations on YouTube?</strong> On desktop, pausing and clearing watch history empties the home feed. To also hide the Up next sidebar, comments and Shorts, use an extension like Pagic or Unhook.
+<strong>Can I hide YouTube comments?</strong> Yes. In Pagic, hide the comments section, or use Style → Blur until hover so comments stay blurred until you point at them.
+<strong>How do I get rid of the YouTube home feed?</strong> Hide the video grid on the home page with Pagic, or pause and clear your watch history in YouTube&#39;s settings.
+<strong>Does hiding recommendations affect what YouTube recommends?</strong> No. Hiding happens in your browser only; YouTube still sees what you watch as usual.
+<strong>Can I undo it?</strong> Yes. Every hidden part is listed in Pagic&#39;s Changes, where you can switch it off or undo it.</p>
+
+      </div>
+      <aside class="post-cta">
+  <img src="/assets/pagic.png" alt="" width="72" height="72" loading="lazy">
+  <div>
+    <p class="post-cta-title">A YouTube that waits for you</p>
+    <p>Pagic hides the feed, the sidebar and the comments on YouTube, and remembers it. Free for one site, with every tool.</p>
+    <a class="button button-small" href="https://chromewebstore.google.com/detail/pagic/lmpmkmabloeammjcjelokphkmaelokdp?utm_source=pagic.dev&utm_medium=blog&utm_campaign=hide-youtube-recommendations-and-comments" data-umami-event="Install" data-umami-event-post="hide-youtube-recommendations-and-comments">Add Pagic to Chrome</a>
+  </div>
+</aside>
+      <footer class="post-author">
+        <img src="/assets/pagic.png" alt="" width="56" height="56" loading="lazy">
+        <p>I'm Konstantin, and I make Pagic on my own: a Chrome extension for hiding, recoloring and marking up any website. I write these guides from the problems I ran into while building it. Questions or corrections: <a href="mailto:support@pagic.dev">support@pagic.dev</a>.</p>
+      </footer>
+      <nav class="post-related" aria-label="More from the blog"><p>Keep reading</p><ul><li><a href="/blog/how-to-hide-youtube-shorts/">How to Hide YouTube Shorts on Desktop (For Good)</a></li><li><a href="/blog/hide-elements-on-any-website/">How to Permanently Hide Any Element on a Website</a></li><li><a href="/blog/how-to-customize-any-website/">How to Customize Any Website in Chrome (No Code)</a></li></ul></nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <span>© 2026 Pagic</span>
+    <a href="/">Home</a>
+    <a href="/blog/">Blog</a>
+    <a href="/about/">About</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="/terms/">Purchase terms</a>
+    <a href="/support/">Support</a>
+  </footer>
+</body>
+</html>

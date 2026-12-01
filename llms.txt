@@ -26,6 +26,7 @@ Key facts:
 
 ## Guides
 
+- [How to Hide YouTube Recommendations, Comments and the Home Feed](https://pagic.dev/blog/hide-youtube-recommendations-and-comments/): Turn YouTube into a search box: hide the home feed, the Up next sidebar, comments and end screens in Chrome, and keep them hidden on every visit.
 - [A Stylus Alternative for People Who Don't Write CSS](https://pagic.dev/blog/stylus-alternative-without-css/): Stylus is great if you write CSS. If you'd rather click, here's how to restyle websites in Chrome without code, and when to keep Stylus around anyway.
 - [How to Permanently Hide Any Element on a Website](https://pagic.dev/blog/hide-elements-on-any-website/): Hide ads, banners, sidebars, pop-ups and feeds on any website in Chrome, and keep them hidden after you reload. Four ways, from DevTools to one click.
 - [How to Get Dark Mode in Google Docs and Sheets (Desktop)](https://pagic.dev/blog/google-docs-dark-mode/): Google Docs and Sheets stay white in a desktop browser, even with Chrome in dark mode. Here's how to get a real dark page, and why most dark modes break it.

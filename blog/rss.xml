@@ -7,6 +7,13 @@
   <description>Guides to customizing websites in Chrome, from the maker of Pagic.</description>
   <language>en</language>
   <item>
+    <title>How to Hide YouTube Recommendations, Comments and the Home Feed</title>
+    <link>https://pagic.dev/blog/hide-youtube-recommendations-and-comments/</link>
+    <guid>https://pagic.dev/blog/hide-youtube-recommendations-and-comments/</guid>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate>
+    <description>Turn YouTube into a search box: hide the home feed, the Up next sidebar, comments and end screens in Chrome, and keep them hidden on every visit.</description>
+  </item>
+  <item>
     <title>A Stylus Alternative for People Who Don't Write CSS</title>
     <link>https://pagic.dev/blog/stylus-alternative-without-css/</link>
     <guid>https://pagic.dev/blog/stylus-alternative-without-css/</guid>
