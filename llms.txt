@@ -26,6 +26,7 @@ Key facts:
 
 ## Guides
 
+- [How to Hide the LinkedIn Feed (and Keep Messages and Jobs)](https://pagic.dev/blog/hide-linkedin-feed/): Hide LinkedIn's feed, promoted posts, Puzzles and news on desktop, while messages, jobs and search keep working. Three ways, with steps for each.
 - [How to Hide YouTube Recommendations, Comments and the Home Feed](https://pagic.dev/blog/hide-youtube-recommendations-and-comments/): Turn YouTube into a search box: hide the home feed, the Up next sidebar, comments and end screens in Chrome, and keep them hidden on every visit.
 - [A Stylus Alternative for People Who Don't Write CSS](https://pagic.dev/blog/stylus-alternative-without-css/): Stylus is great if you write CSS. If you'd rather click, here's how to restyle websites in Chrome without code, and when to keep Stylus around anyway.
 - [How to Permanently Hide Any Element on a Website](https://pagic.dev/blog/hide-elements-on-any-website/): Hide ads, banners, sidebars, pop-ups and feeds on any website in Chrome, and keep them hidden after you reload. Four ways, from DevTools to one click.
