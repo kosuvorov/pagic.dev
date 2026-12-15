@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reader Mode in Chrome: Built-in vs Extensions (2026) | Pagic</title>
+  <meta name="description" content="How to turn on reader mode in Chrome, what the built-in Reading mode does, and when a reader extension works better, with keyboard shortcuts and themes.">
+  <link rel="canonical" href="https://pagic.dev/blog/reader-mode-in-chrome/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Konstantin Suvorov">
+  <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16141b" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/favicon-128.png">
+  <link rel="alternate" type="application/rss+xml" title="The Pagic blog" href="/blog/rss.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Pagic">
+  <meta property="og:url" content="https://pagic.dev/blog/reader-mode-in-chrome/">
+  <meta property="og:title" content="Reader Mode in Chrome: Built-in vs Extensions (2026)">
+  <meta property="og:description" content="How to turn on reader mode in Chrome, what the built-in Reading mode does, and when a reader extension works better, with keyboard shortcuts and themes.">
+  <meta property="og:image" content="https://pagic.dev/assets/shots2/reader-light.webp">
+  <meta property="article:published_time" content="2026-12-15">
+  <meta property="article:modified_time" content="2026-12-15">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Reader Mode in Chrome: Built-in vs Extensions (2026)">
+  <meta name="twitter:description" content="How to turn on reader mode in Chrome, what the built-in Reading mode does, and when a reader extension works better, with keyboard shortcuts and themes.">
+  <meta name="twitter:image" content="https://pagic.dev/assets/shots2/reader-light.webp">
+  <script>try { const theme = localStorage.getItem("pagic-theme"); if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme; } catch {}</script>
+  <link rel="preload" href="/assets/fonts/dm-sans-regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Reader Mode in Chrome: Built-in vs Extensions (2026)",
+    "description": "How to turn on reader mode in Chrome, what the built-in Reading mode does, and when a reader extension works better, with keyboard shortcuts and themes.",
+    "image": "https://pagic.dev/assets/shots2/reader-light.webp",
+    "datePublished": "2026-12-15",
+    "dateModified": "2026-12-15",
+    "author": {
+      "@type": "Person",
+      "name": "Konstantin Suvorov",
+      "url": "https://pagic.dev/about/",
+      "sameAs": [
+        "https://konsu.dev/",
+        "https://github.com/kosuvorov",
+        "https://www.linkedin.com/in/kosuvorov",
+        "https://www.youtube.com/@kosuvorov"
+      ]
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Pagic",
+      "url": "https://pagic.dev/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://pagic.dev/assets/pagic.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://pagic.dev/blog/reader-mode-in-chrome/"
+    },
+    "keywords": [
+      "reader mode chrome",
+      "chrome reading mode",
+      "reader view chrome",
+      "reader mode extension",
+      "how to enable reader mode in chrome"
+    ],
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "Pagic",
+      "applicationCategory": "BrowserApplication",
+      "url": "https://pagic.dev/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Pagic",
+        "item": "https://pagic.dev/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://pagic.dev/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Reader Mode in Chrome: Built-in vs Extensions (2026)",
+        "item": "https://pagic.dev/blog/reader-mode-in-chrome/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I enable reader mode in Chrome?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Right-click the page and choose Open in reading mode. Chrome opens the article full screen; you can switch it back to the side panel in its options."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Chrome have a reader mode shortcut?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not by default. Pagic's Reader opens with Alt+Shift+R, and you can change the shortcut at chrome://extensions/shortcuts."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why doesn't reader mode work on some pages?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Reader mode needs an article to find. Home pages, feeds and app-like sites don't have one, and some pages show an access check instead of the article."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Pagic's Reader free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, on every site, even on Pagic's free plan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can reader mode remove cookie banners?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pagic's Reader filters out cookie notices when it builds the clean page. It doesn't accept or reject them on the site."
+        }
+      }
+    ]
+  }
+]
+  </script>
+  <script src="/config.js" defer></script>
+  <script src="/theme.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Pagic home">
+      <img src="/assets/wordmark-p.webp" alt="" width="140" height="200">
+      <span>agic</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="/#how">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <button type="button" class="theme-toggle" aria-label="Switch to dark mode" title="Light or dark">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+      <a class="button button-small" href="/#get">Get Pagic</a>
+    </nav>
+  </header>
+  <main class="post" id="main">
+    <article>
+      <nav class="post-crumbs" aria-label="Breadcrumb"><a href="/">Pagic</a> <span aria-hidden="true">›</span> <a href="/blog/">Blog</a></nav>
+      <h1>Reader Mode in Chrome: Built-in vs Extensions (2026)</h1>
+      <p class="post-meta">By <a href="/about/" rel="author">Konstantin Suvorov</a>, who makes Pagic · <time datetime="2026-12-15">15 December 2026</time> · 3 min read</p>
+      <nav class="post-toc" aria-label="In this article"><p>In this article</p><ol><li><a href="#how-to-turn-on-chrome-39-s-built-in-reading-mode">How to turn on Chrome&#39;s built-in reading mode</a></li><li><a href="#how-pagic-39-s-reader-works">How Pagic&#39;s Reader works</a></li><li><a href="#built-in-vs-pagic-39-s-reader">Built-in vs Pagic&#39;s Reader</a></li><li><a href="#when-reader-mode-isn-39-t-the-right-fix">When reader mode isn&#39;t the right fix</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li></ol></nav>
+      <div class="post-body">
+<p>To use reader mode in Chrome, right-click a page and choose <strong>Open in reading mode</strong>, which since 2026 opens the article full screen without ads and sidebars (it used to live only in a side panel). For a reader view with a keyboard shortcut, Safari-style themes and your own fonts on every site, an extension like Pagic adds a Reader you open with <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd>. Here&#39;s how both work and when to use which.</p>
+<h2 id="how-to-turn-on-chrome-39-s-built-in-reading-mode">How to turn on Chrome&#39;s built-in reading mode</h2>
+<ol>
+<li>Open an article.</li>
+<li>Right-click the page and choose <strong>Open in reading mode</strong>, or use the reading mode button if you&#39;ve pinned it to the toolbar.</li>
+<li>Chrome opens the text full screen, with options for font, size, spacing and colors, and <strong>Read Aloud</strong>.</li>
+</ol>
+<p>Google announced this immersive reading mode for desktop Chrome in April 2026. Before that, reading mode only opened in the narrow side panel next to the page, and you can still switch back to the side panel if you prefer it.</p>
+<p><strong>Good:</strong> built in, free, and it can read pages aloud. <strong>Not so good:</strong> the reader view is Chrome&#39;s, so your choice of themes and fonts is Chrome&#39;s too, and it doesn&#39;t come with other page fixes.</p>
+<h2 id="how-pagic-39-s-reader-works">How Pagic&#39;s Reader works</h2>
+<p>Pagic&#39;s Reader is like Safari&#39;s Reader: it shows the article (title, author, text and pictures) on a clean page, without menus, ads or sidebars.</p>
+<ul>
+<li><strong>Open it with <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd></strong> (<kbd>⌥⇧R</kbd> on Mac) or from Pagic&#39;s panel. Esc closes it.</li>
+<li><strong>Themes:</strong> Auto (white by day, night while your system is dark), White, Sepia, Gray or Night.</li>
+<li><strong>Fonts:</strong> New York, Georgia, San Francisco, SF Mono, or any font on your computer, each shown in its own face.</li>
+<li><strong>Long articles</strong> get an <strong>On this page</strong> outline, and wide tables scroll inside the column.</li>
+<li><strong>Forums and Q&amp;A pages</strong> keep the question and answers together, with the accepted answer first.</li>
+<li><strong>Reader filters out cookie notices</strong> and hidden interface panels, and keeps code examples and expandable sections.</li>
+</ul>
+<p>Reader is free on every site, and opening it doesn&#39;t give Pagic ongoing access to the site: it gets that one tab for the moment.</p>
+<figure class="post-shot"><img class="on-light" src="/assets/shots2/reader-light.webp" alt="An article in Pagic's Reader on a sepia page, with the text size, theme and font menu open" loading="lazy" decoding="async"><img class="on-dark" src="/assets/shots2/reader-dark.webp" alt="An article in Pagic's Reader on a sepia page, with the text size, theme and font menu open" loading="lazy" decoding="async"><figcaption>Reader in Sepia, with the Aa menu open.</figcaption></figure>
+
+<h2 id="built-in-vs-pagic-39-s-reader">Built-in vs Pagic&#39;s Reader</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Chrome reading mode</th>
+<th>Pagic Reader</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Opens with</td>
+<td>Right-click or toolbar button</td>
+<td>Alt+Shift+R or Pagic&#39;s panel</td>
+</tr>
+<tr>
+<td>Read aloud</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Themes</td>
+<td>Chrome&#39;s options</td>
+<td>Auto, White, Sepia, Gray, Night</td>
+</tr>
+<tr>
+<td>Any installed font</td>
+<td>Limited list</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Outline for long articles</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Q&amp;A and forum pages</td>
+<td>Varies</td>
+<td>Question and answers kept together</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Free</td>
+<td>Free</td>
+</tr>
+</tbody></table></div>
+<p>Use Chrome&#39;s if you want it read aloud. Use Pagic&#39;s if you live in reader mode and want it to look your way, with a shortcut.</p>
+<h2 id="when-reader-mode-isn-39-t-the-right-fix">When reader mode isn&#39;t the right fix</h2>
+<p>Reader mode is for articles. For a site you use, not just read (a feed, a dashboard, YouTube), reader mode has nothing to show. That&#39;s where hiding the parts you don&#39;t want works better: see <a href="/blog/how-to-customize-any-website/">how to customize any website</a>. And for recipes buried under ads, Reader is the quickest fix there is: more in how to skip the life story on recipe sites.</p>
+<aside class="post-cta">
+  <img src="/assets/pagic.png" alt="" width="72" height="72" loading="lazy">
+  <div>
+    <p class="post-cta-title">Try Reader on the next article you open</p>
+    <p>Pagic's Reader is free on every site. Press Alt+Shift+R.</p>
+    <a class="button button-small" href="https://chromewebstore.google.com/detail/pagic/lmpmkmabloeammjcjelokphkmaelokdp?utm_source=pagic.dev&utm_medium=blog&utm_campaign=reader-mode-in-chrome" data-umami-event="Install" data-umami-event-post="reader-mode-in-chrome">Add Pagic to Chrome</a>
+  </div>
+</aside>
+
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<p><strong>How do I enable reader mode in Chrome?</strong> Right-click the page and choose Open in reading mode. Chrome opens the article full screen; you can switch it back to the side panel in its options.
+<strong>Does Chrome have a reader mode shortcut?</strong> Not by default. Pagic&#39;s Reader opens with Alt+Shift+R, and you can change the shortcut at chrome://extensions/shortcuts.
+<strong>Why doesn&#39;t reader mode work on some pages?</strong> Reader mode needs an article to find. Home pages, feeds and app-like sites don&#39;t have one, and some pages show an access check instead of the article.
+<strong>Is Pagic&#39;s Reader free?</strong> Yes, on every site, even on Pagic&#39;s free plan.
+<strong>Can reader mode remove cookie banners?</strong> Pagic&#39;s Reader filters out cookie notices when it builds the clean page. It doesn&#39;t accept or reject them on the site.</p>
+
+      </div>
+      <aside class="post-cta">
+  <img src="/assets/pagic.png" alt="" width="72" height="72" loading="lazy">
+  <div>
+    <p class="post-cta-title">Reader is free, on every site</p>
+    <p>Pagic's Reader opens any article as a clean page with Alt+Shift+R, in your font, size and theme. Free everywhere, no setup.</p>
+    <a class="button button-small" href="https://chromewebstore.google.com/detail/pagic/lmpmkmabloeammjcjelokphkmaelokdp?utm_source=pagic.dev&utm_medium=blog&utm_campaign=reader-mode-in-chrome" data-umami-event="Install" data-umami-event-post="reader-mode-in-chrome">Add Pagic to Chrome</a>
+  </div>
+</aside>
+      <footer class="post-author">
+        <img src="/assets/pagic.png" alt="" width="56" height="56" loading="lazy">
+        <p>I'm Konstantin, and I make Pagic on my own: a Chrome extension for hiding, recoloring and marking up any website. I write these guides from the problems I ran into while building it. Questions or corrections: <a href="mailto:support@pagic.dev">support@pagic.dev</a>.</p>
+      </footer>
+      <nav class="post-related" aria-label="More from the blog"><p>Keep reading</p><ul><li><a href="/blog/highlight-and-sticky-notes-on-websites/">How to Highlight and Leave Sticky Notes on Any Website</a></li><li><a href="/blog/hide-linkedin-feed/">How to Hide the LinkedIn Feed (and Keep Messages and Jobs)</a></li><li><a href="/blog/hide-youtube-recommendations-and-comments/">How to Hide YouTube Recommendations, Comments and the Home Feed</a></li></ul></nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <span>© 2026 Pagic</span>
+    <a href="/">Home</a>
+    <a href="/blog/">Blog</a>
+    <a href="/about/">About</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="/terms/">Purchase terms</a>
+    <a href="/support/">Support</a>
+  </footer>
+</body>
+</html>
