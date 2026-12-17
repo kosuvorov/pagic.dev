@@ -26,6 +26,7 @@ Key facts:
 
 ## Guides
 
+- [How to Change the Font on Any Website (Including OpenDyslexic)](https://pagic.dev/blog/change-font-on-any-website/): Change the font, size, line spacing and text width on any website in Chrome, use any font on your computer or OpenDyslexic, and keep it on every visit.
 - [Reader Mode in Chrome: Built-in vs Extensions (2026)](https://pagic.dev/blog/reader-mode-in-chrome/): How to turn on reader mode in Chrome, what the built-in Reading mode does, and when a reader extension works better, with keyboard shortcuts and themes.
 - [How to Highlight and Leave Sticky Notes on Any Website](https://pagic.dev/blog/highlight-and-sticky-notes-on-websites/): Highlight text, underline, draw and stick notes on any web page in Chrome, and find them there next time you visit. How it works, and which tool to pick.
 - [5 Dark Reader Alternatives for Chrome (2026)](https://pagic.dev/blog/dark-reader-alternatives/): Looking for a Dark Reader alternative? Five ways to get dark mode on websites in Chrome, compared on photos, per-site control, Google Docs and extras.
